@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "echo-bot": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
